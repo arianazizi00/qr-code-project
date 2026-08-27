@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+.outfit{
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit';
+}
+
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+
+#root{
+    background-color: hsl(212, 45%, 89%);
+    min-height: 100svh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.card-container{
+    /* border: 2px solid orange; */
+    border-radius: 15px;
+    background-color: hsl(0, 0%, 100%);
+    padding: 15px;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+    max-width: 360px;
+    box-shadow: 0 25px 40px -20px hsl(216, 15%, 48%);
+}
+
+.image-container{
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.image-container img{
+    border-radius: 10px;
+    /* width: 300px;
+    height: 300px; */
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.text-container{
+    /* border: 1px solid red; */
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+h2{
+    color: hsl(218, 44%, 22%);
+    
+}
+
+.text-container p{
+    font-size: 15px;
+    color: hsl(216, 15%, 48%);
+    padding: 0 15px;    
+}
+
+@media (min-width: 768px){
+
+    .card-container{
+        max-width: 360px;
+    }
+    
+}
+
+@media (min-width: 1024px){
+    .card-container{
+        max-width: 360px;
+    }
+}
+
+@media (min-width: 1440px){
+    .card-container{
+        width: 25%;
+    }
+}
